@@ -7,18 +7,18 @@
 安装包直接从 GitHub Releases 下载，不经过官网服务器流量：
 
 ```bash
-brew install --cask ljiulong/takt/takt
+brew install --cask takttv/tap/takt
 ```
 
 升级：
 
 ```bash
-brew upgrade --cask ljiulong/takt/takt
+brew upgrade --cask takttv/tap/takt
 ```
 
 > 支持 macOS 12 及以上（Apple Silicon / M 系列芯片）。  
-> 如 Homebrew 提示需要信任第三方 tap，可执行：`brew trust --cask ljiulong/takt/takt`。  
-> Tap 仓库：[`ljiulong/homebrew-takt`](https://github.com/ljiulong/homebrew-takt)
+> 如 Homebrew 提示需要信任第三方 tap，可执行：`brew trust --cask takttv/tap/takt`。  
+> Tap 仓库：[`takttv/homebrew-tap`](https://github.com/takttv/homebrew-tap)
 
 ## 最新版直接下载
 
